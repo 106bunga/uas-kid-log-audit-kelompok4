@@ -1,0 +1,34 @@
+{
+  "kelompok": 4,
+  "anggota": [
+    [
+      "Bunga Desmitha Cahyarani",
+      "25031554106"
+    ],
+    [
+      "Rhea Kisi Neysa Kalma",
+      "25031554099"
+    ],
+    [
+      "Widhi Fajriyatur Ramdhani",
+      "25031554075"
+    ],
+    [
+      "Ananda Nayla Kinanthi Sekartaji",
+      "25031554113"
+    ]
+  ],
+  "konfig": {
+    "seed": 4999,
+    "n_entri": 5000,
+    "ukuran_batch": 1000,
+    "algoritma_ttd": "ed25519",
+    "n_ukur_verifikasi": [
+      1000,
+      10000
+    ],
+    "mode_uji_cepat": false
+  },
+  "konfig_id": "6a5a12d4",
+  "algoritma_ttd": "ed25519"
+}
