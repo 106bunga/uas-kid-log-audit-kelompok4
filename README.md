@@ -25,7 +25,7 @@ Program Studi S-1 Sains Data, FMIPA, Universitas Negeri Surabaya
 - **Verifikator rantai:** Memeriksa kecocokan `prev_hash` dan `hash_entri`, lalu meneruskan pengecekan memakai `entri["hash"]` agar satu kerusakan tidak menandai seluruh baris sesudahnya.
 
 ## Isi Repositori
-- `Proyek_KID_2026_Audit_log.ipynb` — Notebook implementasi sistem log-audit, 7 skenario serangan, dan evaluasi metrik.
+- `Proyek_KID_2026_Audit_log(1).ipynb` — Notebook implementasi sistem log-audit, 7 skenario serangan, dan evaluasi metrik.
 - `konfig_kelompok.json` — Identitas kelompok dan parameter konfigurasi final.
 - `grafik1_deteksi.png` — Matriks deteksi serangan terhadap `V-hash`, `V-hmac`, dan `V-ttd`.
 - `grafik2_waktu.png` — Grafik perbandingan waktu verifikasi penuh vs bukti Merkle satu entri.
@@ -48,7 +48,7 @@ Program Studi S-1 Sains Data, FMIPA, Universitas Negeri Surabaya
 4. **Overhead Penyimpanan:** Total tambahan `96.06 byte/entri` (`32.00 B` hash rantai + `32.00 B` prev_hash + `32.00 B` HMAC + `0.06 B` tanda tangan checkpoint Ed25519).
 
 ## Cara Menjalankan
-1. Buka `Proyek_KID_2026_Audit_log.ipynb` di Google Colab atau Jupyter Notebook (Python 3.10+).
+1. Buka `Proyek_KID_2026_Audit_log(1).ipynb` di Google Colab atau Jupyter Notebook (Python 3.10+).
 2. Install dependensi jika belum tersedia:
    ```bash
    pip install cryptography pandas matplotlib
