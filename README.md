@@ -30,7 +30,7 @@ Program Studi S-1 Sains Data, FMIPA, Universitas Negeri Surabaya
 - `grafik1_deteksi.png` — Matriks deteksi serangan terhadap `V-hash`, `V-hmac`, dan `V-ttd`.
 - `grafik2_waktu.png` — Grafik perbandingan waktu verifikasi penuh vs bukti Merkle satu entri.
 
-## Ringkasan Hasil Evaluasi
+## Rangkuman Hasil Evaluasi
 1. **Deteksi Serangan (7 Skenario):**
    - `V-hash`: mendeteksi A1–A4, tetapi **LOLOS** pada A5, A6, dan A7.
    - `V-hmac`: mendeteksi A1–A5, tetapi **LOLOS** pada A6 (kunci HMAC bocor) dan A7 (truncation).
