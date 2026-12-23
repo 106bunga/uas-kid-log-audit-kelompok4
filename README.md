@@ -1,4 +1,4 @@
-# Sistem Log-Audit Kriptografis (Studi Kasus Koperasi Simpan-Pinjam)
+# Implementasi Sistem Log-Audit Kriptografis (Studi Kasus Koperasi Simpan-Pinjam)
 
 Proyek UAS Mata Kuliah **Keamanan dan Integritas Data** — Semester Gasal 2026/2027  
 Program Studi S-1 Sains Data, FMIPA, Universitas Negeri Surabaya
